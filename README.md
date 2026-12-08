@@ -9,7 +9,7 @@ Quoting the launch: congrats on shipping - my agent opened twelve tabs of your d
 ## Run it
 
 ```sh
-python3 main.py && cat /output/entry.txt
+npx tsx main.ts && cat /output/entry.txt
 ```
 
 The line is written to `/output/entry.txt` on every run, byte for byte the same.
